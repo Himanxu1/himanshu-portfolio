@@ -1,5 +1,11 @@
 export const blogs = [
   {
+    title: "How vite works under the hood",
+    description:
+      "A simplified explaination how vite works internally.",
+    link: "https://himanxu.hashnode.dev/how-vite-works-under-the-hood-simplest-explanation",
+  },
+  {
     title: "Understanding Event Loop in Javascript",
     description:
       "A deep dive into how the event loop works in JavaScript and its importance.",
